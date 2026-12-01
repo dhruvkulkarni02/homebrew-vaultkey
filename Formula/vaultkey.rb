@@ -3,20 +3,13 @@ class Vaultkey < Formula
 
   desc "Local, offline password manager with Argon2id and AES-256-GCM"
   homepage "https://github.com/dhruvkulkarni02/vaultkey"
-  url "https://github.com/dhruvkulkarni02/vaultkey/releases/download/v2.2.1/vaultkey_cli-2.2.1.tar.gz"
-  sha256 "1e24808dc0538c7b364d3f61305d6b0080f02c1b85936533d888e757f5e5c5a3"
+  url "https://github.com/dhruvkulkarni02/vaultkey/releases/download/v2.2.2/vaultkey_cli-2.2.2.tar.gz"
+  sha256 "fcd970f80184be2f92171b1977a393428e4c5ecbad653abf497f99f46fb6a4a6"
   license "MIT"
 
   livecheck do
     url :stable
     strategy :github_latest
-  end
-
-  bottle do
-    root_url "https://github.com/dhruvkulkarni02/homebrew-vaultkey/releases/download/vaultkey-2.2.1"
-    sha256 cellar: :any, arm64_tahoe:   "1ee3e28162b0d072080f62efb52bc1ef9d2418d03e1aeed3e96a2e5355e70365"
-    sha256 cellar: :any, arm64_sequoia: "f7dfdea71e47d755d304dd2c1fb73a14a7c8a07f7e838356b605c3ee6cbc2354"
-    sha256 cellar: :any, x86_64_linux:  "505fc70743f479216899bc899b8dab509b614676a19af606bcb9409d2ffef64a"
   end
 
   depends_on "pkg-config" => :build
