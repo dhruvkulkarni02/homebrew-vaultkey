@@ -12,6 +12,13 @@ class Vaultkey < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/dhruvkulkarni02/homebrew-vaultkey/releases/download/vaultkey-2.2.2"
+    sha256 cellar: :any, arm64_tahoe:   "b8edef1ce7ecee56f3e896037d9812ff85e4ae92c17cf5d23c45f718cf6f7b0f"
+    sha256 cellar: :any, arm64_sequoia: "86fdacdda8fe5e280f2b81cc62ee57a0fe2837640cdec762a5306e3de158b874"
+    sha256 cellar: :any, x86_64_linux:  "ad0199eef874a24da2f3021aac89017358891f12b089efca626ed867da9ef1cd"
+  end
+
   depends_on "pkg-config" => :build
   depends_on "rust" => :build
   depends_on "openssl@3"
