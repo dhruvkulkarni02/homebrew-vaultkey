@@ -3,8 +3,8 @@ class Vaultkey < Formula
 
   desc "Local, offline password manager with Argon2id and AES-256-GCM"
   homepage "https://github.com/dhruvkulkarni02/vaultkey"
-  url "https://github.com/dhruvkulkarni02/vaultkey/releases/download/v2.2.2/vaultkey_cli-2.2.2.tar.gz"
-  sha256 "fcd970f80184be2f92171b1977a393428e4c5ecbad653abf497f99f46fb6a4a6"
+  url "https://github.com/dhruvkulkarni02/vaultkey/releases/download/v2.2.3/vaultkey_cli-2.2.3.tar.gz"
+  sha256 "9bf06da0d28b44cebf383f0fa548bd935dacfe31bb26d250ac6d3a654836b56c"
   license "MIT"
 
   livecheck do
